@@ -1,0 +1,7 @@
+.venv
+__pycache__
+*.pyc
+state.json
+.env
+.cursor
+docs/
